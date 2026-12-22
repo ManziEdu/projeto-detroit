@@ -1,0 +1,31 @@
+O que é o Led na cabeça?
+
+O LED , é um biocomponente de feedback externo , é um pequeno círculo localizado na têmpora direita dos androides da CyberLife em Detroit: Become Human. 
+
+De acordo com a Lei Americana de Androides, os androides são obrigados a portá-lo para identificá-los e distingui-los dos humanos. Como é um importante marcador de sua identidade androide, androides fugitivos e divergentes geralmente o escondem ou o removem para se passarem por humanos.
+
+O LED está nivelado com a pele, inserido em uma pequena depressão na parte superior da têmpora direita. A pele humana ativada cobre a área ao redor, assim como o resto do corpo. Parece estar fixado de forma bastante superficial, pois pode ser removido sem causar muitos danos à cabeça; pode ser cortado ou arrancado com qualquer objeto pontiagudo. Interferir nele causa apenas uma breve desativação local da pele na têmpora. Após a remoção do LED, a têmpora é logo coberta novamente pela pele ativada.
+
+Como um biocomponente de feedback externo, o LED acende, pisca e muda de cor, de acordo com a quantidade, o esforço e a qualidade do processamento mental do androide, sua condição física e, em androides divergentes, suas emoções. O LED sempre indicará a pior condição, tanto mental quanto física. Também funciona como um identificador de androide.
+
+//
+
+Para que serve as cores?
+
+Ele acende em cores diferentes (azul, amarelo e vermelho) de acordo com os processos mentais e a condição geral do androide.
+
+A cor alterna entre azul, amarelo e vermelho, representando uma escala geral de bom a ruim: 
+
+Azul significa uma condição estável e boa, normal. 
+
+[imagem]
+
+Amarelo indica aumento de atividade, tensão ou processamento, uma anormalidade temporária. 
+
+[imagem]
+
+Vermelho significa níveis críticos de esforço, desequilíbrio e sobrecarga do sistema, uma anormalidade.
+
+[imagem]
+
+

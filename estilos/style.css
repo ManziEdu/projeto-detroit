@@ -1,0 +1,159 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jersey+10+Charted&family=Kaushan+Script&family=Titillium+Web:ital,wght@0,200;0,300;0,400;1,200;1,300;1,400&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face{
+    font-family: 'Android';
+    src: url('../fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+}
+
+:root {
+    --cor0: #011142;
+    --cor1: #011C6B;
+    --cor2: #0231BD;
+    --cor3: #023BE6;
+    --cor4: #295b85;
+
+    --fonte-padrao: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    --fonte-android: 'Android', cursive;
+}
+
+
+* {
+    font-family: var(--fonte-padrao);
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+a.externo::after {
+    content: '\1F517';
+}
+
+body, html {
+    background-color:var(--cor0);
+    height: 100%;
+    width: 100%;
+}
+
+header {
+    background-image: linear-gradient(to bottom, var(--cor3), var(--cor0));
+    text-align: center;
+    min-height: 150px;
+    padding-top: 50px;
+}
+nav {
+    text-align: center;
+    background-color: var(--cor0);
+    padding: 10px;
+    padding-bottom: 20px;
+}
+nav > a {
+    color: var(--cor3);
+    padding: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition-duration: .5s;
+}
+nav > a:hover {
+    background-color: var(--cor2);
+    color: var(--cor3);
+}
+
+div {
+    min-width: 200px;
+    max-width: 950px;
+    margin: auto;
+    padding: 15px;
+    padding-bottom: 10px;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.452);
+    border-radius: 20px;
+}
+
+h1{
+    text-align: center;
+    font-family: var(--fonte-android);
+    color: var(--cor2);
+    font-weight: normal;
+}
+
+h1.white {
+     color: white;
+}
+
+h2{
+    text-align: left;
+    padding: 4px;
+    font-family: var(--fonte-android);
+    background-image: linear-gradient(to right, var(--cor4), transparent);
+    color: var(--cor2);
+    font-weight: normal;
+}
+
+h3{
+    padding: 3px;
+    color: var(--cor2);
+}
+
+h3.sub {
+    padding: 4px;
+    color: white;
+    background-image: linear-gradient(to right, var(--cor2), transparent);
+}
+
+div p {
+    margin: 10px;
+    text-align: justify;
+    text-indent: 25px;
+    font-size: 1em;
+    line-height: 1.6em;
+ }
+ 
+div strong {
+    color: #011C6B;
+    font-weight: bold;
+ }
+
+div strong.red {
+    color: darkred;
+    font-weight: bold;
+}
+
+div a {
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #2349bbcb;
+    padding: 3px 5px;
+ }
+
+div a:hover {
+    text-decoration: underline;
+    color: #011C6B;
+ }
+
+div img {
+    width: 100%;
+ }
+
+p.fagulha {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.155);
+}
+p.footer {
+    background-color: var(--cor1);
+    color: white;
+    text-align: center;
+}
+
+a.anormal {
+    color: white;
+    background-color: var(--cor1);
+}
+
+a.anormal:hover {
+    text-decoration: underline;
+    background-color: var(--cor2);
+}
